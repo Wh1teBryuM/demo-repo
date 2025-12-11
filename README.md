@@ -1,3 +1,3 @@
 #Demo
 
-This a random demo I make for Git tutorial lol
+This a random demo I make for Git tutorial lol!
